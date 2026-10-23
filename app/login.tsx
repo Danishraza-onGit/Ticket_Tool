@@ -204,7 +204,7 @@ export default function LoginScreen() {
 
   return (
     <View style={styles.screen}>
-      <StatusBar style="light" translucent />
+      <StatusBar style="light" />
 
       <KeyboardAvoidingView
         style={styles.keyboardView}

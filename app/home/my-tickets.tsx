@@ -666,7 +666,7 @@ const handleExport = async (range: ExportDateRange) => {
 
 const styles = StyleSheet.create({
   excelBusyOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: COLORS.overlay,
     alignItems: "center",
     justifyContent: "center",

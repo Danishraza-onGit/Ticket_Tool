@@ -897,7 +897,7 @@ export default function ProjectsScreen() {
 
 const styles = StyleSheet.create({
   excelBusyOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: COLORS.overlay,
     justifyContent: "center",
     alignItems: "center",

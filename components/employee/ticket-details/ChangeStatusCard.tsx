@@ -11,20 +11,20 @@ import { Ionicons } from "@expo/vector-icons";
 
 import { COLORS } from "../../../constants/colors";
 
-import type {
-  CustomerTicketStatus,
-} from "../../../types/customer";
+import type { Ticket } from "../../../types/ticket";
+
+type TicketStatus = Ticket["status"];
 
 type ChangeStatusCardProps = {
-  currentStatus: CustomerTicketStatus;
+  currentStatus: TicketStatus;
 
   onStatusPress?: (
-    status: CustomerTicketStatus
+    status: TicketStatus
   ) => void;
 };
 
 type StatusOption = {
-  value: CustomerTicketStatus;
+  value: TicketStatus;
   label: string;
   icon:
     | "time-outline"
@@ -51,7 +51,7 @@ const statusOptions: StatusOption[] = [
 ];
 
 function getStatusColors(
-  status: CustomerTicketStatus
+  status: TicketStatus
 ) {
   switch (status) {
     case "Pending":
